@@ -33,6 +33,7 @@ jobs:
       - name: Output information
         run: |
           echo ${{env.MONGODB_USERNAME}}
+          echo ${{secrets.MONGODB_PASSWORD}}
   deploy:
     needs: test
     runs-on: ubuntu-latest
